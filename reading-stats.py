@@ -5,7 +5,7 @@ import math
 import matplotlib.pyplot as plt
 from matplotlib.ticker import MultipleLocator
 
-# FILNAMES
+# FILENAMES
 readingInsights = 'datasets/Kindle.reading-insights-sessions_with_adjustments.csv'
 readingSession = 'datasets/Kindle.Devices.ReadingSession.csv'
 grLibrary = 'datasets/goodreads_library_export.csv'
@@ -210,7 +210,7 @@ def faveAuthors():
     
     return author_count
 
-# Visualize hourly reading trend oer day
+# Visualize hourly reading trend per day
 def hourlyReading():
     session = clean_session_file()
     session = session[['start_local', 'end_local', 'start_date', 'end_date', 'start_hour', 'start_hour_decimal']]
